@@ -47,7 +47,7 @@ If you need to confirm the exact variable name or fallback, `src/main.rs` is the
 
 ## Configure in OpenCode
 
-Any MCP-compatible client works, including OpenCode, Claude Code, and Cursor. For OpenCode, add an entry to your config file:
+Any MCP-compatible client works, including OpenCode, assistant-code, and Cursor. For OpenCode, add an entry to your config file:
 
 ```json
 {
