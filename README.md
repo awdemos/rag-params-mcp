@@ -1,5 +1,7 @@
 # rag-params-mcp
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/awdemos)
+
 A small Rust program that speaks MCP (Model Context Protocol) over stdio. It lets an AI coding client query a separate [rag-params-finder](https://github.com/awdemos/rag-params-finder) HTTP API for previously indexed sessions and prompts, instead of re-reading chat history.
 
 ## What It Does
